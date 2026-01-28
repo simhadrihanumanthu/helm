@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  simha:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-01-28T19:01:03.144914715Z"
+    description: A Helm chart for Kubernetes
+    digest: 06db290bb3af674f487308aba8b625c67da6973f39d1dcbcb6877d1697b67e61
+    name: simha
+    type: application
+    urls:
+    - simha-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-28T19:01:03.14420871Z"
